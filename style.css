@@ -1,0 +1,159 @@
+
+/* ===================================== */
+/* GENERAL */
+/* ===================================== */
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+
+/* ===================================== */
+/* BANNER */
+/* ===================================== */
+
+.banner{
+    background: linear-gradient(to right, #2563eb, #1e3a8a);
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+.banner input{
+    padding: 10px;
+    width: 250px;
+}
+
+.button-group button{
+    margin: 10px;
+    padding: 12px 18px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+#exploreList{
+    margin-top: 20px;
+    list-style-type: square;
+}
+
+
+/* ===================================== */
+/* BIBLE VERSE SECTION */
+/* ===================================== */
+
+.bible-section{
+    background: linear-gradient(to bottom, #fef3c7, #fde68a);
+    padding: 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.verse-card{
+    width: 550px;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    border: 4px solid gold;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+
+    transition: all 0.5s ease;
+}
+
+.cross{
+    font-size: 50px;
+    color: goldenrod;
+    margin-bottom: 10px;
+}
+
+#verseTitle{
+    color: #7c2d12;
+}
+
+.verse{
+    font-size: 22px;
+    font-style: italic;
+    line-height: 1.8;
+    color: #444;
+}
+
+.verse-buttons button{
+    margin: 10px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #7c2d12;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+/* ===================================== */
+/* LOGIN SECTION */
+/* ===================================== */
+
+.login-section{
+    background: #dbeafe;
+    text-align: center;
+    padding: 50px;
+}
+
+.login-section input{
+    display: block;
+    margin: 10px auto;
+    width: 300px;
+    padding: 12px;
+}
+
+.login-section button{
+    padding: 12px 18px;
+}
+
+#message{
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+/* ===================================== */
+/* INVENTORY */
+/* ===================================== */
+
+.inventory-section{
+    background: white;
+    padding: 50px;
+}
+
+.inventory-form input{
+    padding: 10px;
+    margin: 5px;
+}
+
+.inventory-form button{
+    padding: 10px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td{
+    border: 1px solid black;
+}
+
+th{
+    background: #1e3a8a;
+    color: white;
+}
+
+th, td{
+    padding: 15px;
+    text-align: center;
+}

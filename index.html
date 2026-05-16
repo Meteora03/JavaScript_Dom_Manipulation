@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Activity</title>
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================================== -->
+    <!-- BANNER SECTION -->
+    <!-- ===================================== -->
+
+    <section class="banner">
+
+        <h1>Things I Want To Explore In My Life</h1>
+
+        <input type="text" id="itemInput" placeholder="Enter new item">
+
+        <div class="button-group">
+
+            <button onclick="addItem()">Add Item</button>
+
+            <button onclick="changeFont()">Change Font</button>
+
+            <button onclick="makeBold()">Toggle Bold</button>
+
+        </div>
+
+        <ul id="exploreList">
+            <li>Japan</li>
+            <li>Mountain Hiking</li>
+        </ul>
+
+    </section>
+
+
+    <!-- ===================================== -->
+    <!-- BIBLE VERSE SECTION -->
+    <!-- ===================================== -->
+
+    <section class="bible-section">
+
+        <div class="verse-card" id="verseCard">
+
+            <div class="cross" id="crossSymbol">✝</div>
+
+            <h2 id="verseTitle">Matthew 6:33</h2>
+
+            <p class="verse" id="verseText">
+                "But seek first his kingdom and his righteousness,
+                and all these things will be given to you as well."
+            </p>
+
+            <div class="verse-buttons">
+
+                <button onclick="changeTheme()">
+                    Change Theme
+                </button>
+
+                <button onclick="changeDesign()">
+                    Change Design
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ===================================== -->
+    <!-- LOGIN SECTION -->
+    <!-- ===================================== -->
+
+    <section class="login-section">
+
+        <h2>Create Account</h2>
+
+        <form id="registerForm">
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Username"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password"
+                required
+            >
+
+            <button type="submit">
+                Register
+            </button>
+
+        </form>
+
+        <p id="message"></p>
+
+    </section>
+
+
+    <!-- ===================================== -->
+    <!-- INVENTORY SECTION -->
+    <!-- ===================================== -->
+
+    <section class="inventory-section">
+
+        <h2>Inventory Management System</h2>
+
+        <div class="inventory-form">
+
+            <input
+                type="text"
+                id="productName"
+                placeholder="Product Name"
+            >
+
+            <input
+                type="number"
+                id="productQty"
+                placeholder="Quantity"
+            >
+
+            <button onclick="addInventory()">
+                Add Product
+            </button>
+
+        </div>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Product</th>
+                    <th>Quantity</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="inventoryTable">
+
+                <tr>
+                    <td>Notebook</td>
+                    <td ondblclick="editQuantity(this)">3</td>
+                </tr>
+
+                <tr>
+                    <td>Ballpen</td>
+                    <td ondblclick="editQuantity(this)">5</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <!-- JAVASCRIPT LINK -->
+    <script src="script.js"></script>
+
+</body>
+</html>
